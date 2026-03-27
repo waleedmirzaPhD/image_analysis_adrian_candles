@@ -1,0 +1,40 @@
+# Large data files
+*.tif
+*.tiff
+*.czi
+*.zarr
+*.h5
+*.hdf5
+
+# ilastik project (can be large)
+*.ilp
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output directories (generated data)
+forILASTIK_*/
+forPOST_*/
+lifetime_combined/
+overlays/
+overlays_*/
+overlays_export/
+png_probs_xy/
+tifs_channel_*/
+zarr2tif/
+filter/
+ch0_/
+ch0_egress/
+ch1_/
+ch1_egress/
